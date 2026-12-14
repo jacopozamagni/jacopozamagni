@@ -4,7 +4,7 @@ I’m a student from Italy who likes building things to understand how they work
 
 ## 🚀 Featured project
 
-### [Programming Tutor](https://github.com/YOUR_USERNAME/programming-tutor)
+### [Programming Tutor](https://github.com/jacopozamagni/programming-tutor)
 An AI app that helps you learn to code, with three modes:
 - **Explain** a concept, with a definition, an example, a common mistake and a check question
 - **Generate** an exercise
